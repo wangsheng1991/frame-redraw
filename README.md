@@ -48,6 +48,11 @@ Open source is what makes that claim checkable: the code, the weights list, the 
 - [ ] `v0.3` — video: frame extract → lane → re-encode, with the caveat that there is no temporal model and therefore no flicker-free guarantee
 - [ ] `v1.0` — comparison page against paid tools, measured on the same files, published with the fixtures
 
+## Related ecosystem hub
+
+- [DLSS 5 Visual Online](https://www.dlss5.app/en/visual-enhancer) — Browser-based visual enhancement and style-conversion tool with interactive comparisons.
+- [DLSS 5 Open-Source Windows Hub](https://www.dlss5.app/en/open-source) — Curated index of open-source real-time frameworks, standalone inference projects and Windows builds.
+
 ## Licence
 
 Apache-2.0 for the code. Model weights keep their own licences and are never redistributed here — [MODELS.md](MODELS.md) lists them with links and the reason each one is allowed. If a licence forbids commercial or server-side use, the model does not go in the registry.
